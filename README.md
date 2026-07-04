@@ -3,7 +3,7 @@ minimap when the enemy breaks through the front line. It is especially
 useful for backline players, like the air player, who quickly need to
 react.
 
-![screenshot of the widget](https://github.com/codesoap/bar_sentinel/releases/download/v0.1.0/demo.png)
+![screenshot of the widget](https://github.com/codesoap/bar_sentinel/releases/download/v0.1.0/demo.jpg)
 
 # Install
 Download the `gui_sentinel.lua` file to the directory `LuaUI\Widgets\`
